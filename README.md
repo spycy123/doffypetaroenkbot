@@ -306,3 +306,4 @@ Terbuka untuk kontribusi, saran perbaikan, dan ide pengembangan fitur baru.
 
 ## Lisensi
 ISC License - Bebas digunakan dan dikembangkan untuk keperluan belajar maupun non-komersial.
+ 
