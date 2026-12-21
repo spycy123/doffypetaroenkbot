@@ -298,7 +298,7 @@ docker run -d \
 Project ini dikembangkan dan dikelola oleh:
 
 - [spycy123](https://github.com/spycy123) - Project Creator & Maintainer
-- [Zulaikha-jpg](https://github.com/Zulaikha-jpg) - Contributor & Developer
+- [Zulaikha-jpg](https://github.com/Zulaikha-jpg) - Contributors & Developer
 
 Terbuka untuk kontribusi, saran perbaikan, dan ide pengembangan fitur baru.
 
